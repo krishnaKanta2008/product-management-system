@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Product</h2>
+<form method="POST">
+  <input class="form-control mb-2" name="name" placeholder="Product Name" required>
+  <input class="form-control mb-2" name="category" placeholder="Category" required>
+  <input class="form-control mb-2" name="price" type="number" step="0.01" placeholder="Price" required>
+  <input class="form-control mb-2" name="quantity" type="number" placeholder="Quantity" required>
+  <textarea class="form-control mb-2" name="description" placeholder="Description"></textarea>
+  <button class="btn btn-primary">Add</button>
+</form>
+{% endblock %}

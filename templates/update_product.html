@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Update Product</h2>
+<form method="POST">
+  <input class="form-control mb-2" name="name" value="{{ product.product_name }}" required>
+  <input class="form-control mb-2" name="category" value="{{ product.category }}" required>
+  <input class="form-control mb-2" name="price" type="number" step="0.01" value="{{ product.price }}" required>
+  <input class="form-control mb-2" name="quantity" type="number" value="{{ product.quantity }}" required>
+  <textarea class="form-control mb-2" name="description">{{ product.description }}</textarea>
+  <button class="btn btn-success">Update</button>
+</form>
+{% endblock %}
